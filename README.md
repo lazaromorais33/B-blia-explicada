@@ -1,1 +1,0 @@
-# B-blia-explicada
