@@ -3,7 +3,7 @@
 
 ## 📄 Arquivo 4 — `pubspec.yaml`
 
-```yaml
+yaml
 name: biblia_explicada
 description: Bíblia com explicação de cada versículo
 publish_to: 'none'
